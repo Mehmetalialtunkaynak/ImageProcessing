@@ -1,0 +1,54 @@
+════════════════════════════════════════════════════════════════════
+  BEYIN MR GELISMIS TUMOR ANALIZ RAPORU
+════════════════════════════════════════════════════════════════════
+
+Tarih: 03/01/2026 21:30:12
+Sistem: Brain MRI Advanced Analysis v6.0
+
+────────────────────────────────────────────────────────────────────
+  GENEL ISTATISTIKLER
+────────────────────────────────────────────────────────────────────
+  Toplam Goruntu: 394
+  Mukemmel Kalite: 285 (72.3%)
+  Iyi Kalite: 23 (5.8%)
+  Orta Kalite: 86 (21.8%)
+
+────────────────────────────────────────────────────────────────────
+  KATEGORI DETAYLARI
+────────────────────────────────────────────────────────────────────
+
+  GLIOMA TÜMÖRÜ
+  ────────────────────────────
+    Goruntu Sayisi     : 100
+    Ort. Beyin Orani   : 55.82%
+    Ort. Tumor Orani   : 24.81%
+    Tumor Tespit Orani : 100.0%
+    Ort. Kalite Skoru  : 98.3
+
+  MENINGIOMA TÜMÖRÜ
+  ────────────────────────────
+    Goruntu Sayisi     : 115
+    Ort. Beyin Orani   : 56.57%
+    Ort. Tumor Orani   : 17.24%
+    Tumor Tespit Orani : 99.1%
+    Ort. Kalite Skoru  : 96.1
+
+  NORMAL BEYIN
+  ────────────────────────────
+    Goruntu Sayisi     : 105
+    Ort. Beyin Orani   : 46.11%
+    Ort. Tumor Orani   : 30.91%
+    Tumor Tespit Orani : 94.3%
+    Ort. Kalite Skoru  : 34.9
+
+  HIPOFIZ TÜMÖRÜ
+  ────────────────────────────
+    Goruntu Sayisi     : 74
+    Ort. Beyin Orani   : 50.70%
+    Ort. Tumor Orani   : 14.82%
+    Tumor Tespit Orani : 100.0%
+    Ort. Kalite Skoru  : 99.4
+
+════════════════════════════════════════════════════════════════════
+  RAPOR SONU
+════════════════════════════════════════════════════════════════════

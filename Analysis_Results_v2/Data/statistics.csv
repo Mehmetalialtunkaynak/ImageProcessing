@@ -1,0 +1,5 @@
+Category,Count,AvgBrainRatio,AvgTumorRatio,TumorDetectionRate,AvgQuality
+Glioma,100,55.82,24.81,100.0,98.3
+Meningioma,115,56.57,17.24,99.1,96.1
+Normal,105,46.11,30.91,94.3,34.9
+Hipofiz,74,50.70,14.82,100.0,99.4

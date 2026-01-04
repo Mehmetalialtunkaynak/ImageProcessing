@@ -33,7 +33,7 @@ MATLAB programını başlatın.
 ### Adım 2: Klasöre Gidin
 MATLAB'ın **Current Folder** kısmında bu projenin olduğu klasöre gidin:
 ```
-C:\Users\Ali\Desktop\EEM-Görüntü İşleme-Mehmet Ali Altunkaynak\ImageProcessing
+C:\Users\Username\Desktop\ImageProcessing
 ```
 
 ### Adım 3: Kodu Çalıştırın
